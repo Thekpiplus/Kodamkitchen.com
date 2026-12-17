@@ -35,8 +35,11 @@ const server = http.createServer((req, res) => {
 
   fs.readFile(filePath, (err, data) => {
     if (err) {
-      res.writeHead(404);
-      res.end("not found");
+      const notFound = path.join(root, "404.html");
+      fs.readFile(notFound, (notFoundErr, notFoundData) => {
+        res.writeHead(404, { "Content-Type": "text/html; charset=utf-8" });
+        res.end(notFoundErr ? "not found" : notFoundData);
+      });
       return;
     }
     const ext = path.extname(filePath).toLowerCase();

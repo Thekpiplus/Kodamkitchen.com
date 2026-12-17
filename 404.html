@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="th" data-lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, follow" />
+    <!-- Google Consent Mode: analytics stay off until the visitor accepts cookies -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag("consent", "default", {
+        ad_storage: "denied",
+        analytics_storage: "denied",
+        ad_user_data: "denied",
+        ad_personalization: "denied",
+        functionality_storage: "granted",
+        security_storage: "granted",
+        wait_for_update: 500
+      });
+    </script>
+    <!-- Google Tag Manager -->
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MX32Z36W"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+    </script>
+    <!-- End Google Tag Manager -->
+    <title>KoDam Kitchen | ไม่พบหน้านี้</title>
+    <meta
+      name="description"
+      content="ไม่พบหน้าที่คุณค้นหา กลับไปที่หน้าแรกของ KoDam Kitchen"
+    />
+    <link rel="icon" href="/images/kodam-kitchen-logo.webp" type="image/webp" />
+    <link rel="apple-touch-icon" href="/images/kodam-kitchen-logo.webp" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                red: "#b40100",
+                gold: "#ffd915",
+                black: "#111111",
+                ink: "#2a2a2a",
+                mute: "#5c5c5c",
+              },
+            },
+            fontFamily: {
+              serif: ['"Cormorant Garamond"', '"Kanit"', "Georgia", "serif"],
+              sans: ['"Outfit"', '"Kanit"', "system-ui", "sans-serif"],
+              thai: ['"Kanit"', "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Kanit:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :lang(th),
+      .font-thai {
+        font-family: "Kanit", sans-serif;
+      }
+      html[data-lang="zh"] body,
+      html[lang="zh-CN"] body {
+        font-family: "Noto Sans SC", "Outfit", sans-serif;
+      }
+      .lang-switch {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.25rem;
+        padding: 0.2rem;
+        border: 1px solid rgba(17, 17, 17, 0.15);
+        border-radius: 9999px;
+        background: rgba(255, 255, 255, 0.85);
+      }
+      .lang-btn {
+        border: 0;
+        background: transparent;
+        color: rgba(17, 17, 17, 0.7);
+        font-size: 0.7rem;
+        font-weight: 600;
+        letter-spacing: 0.06em;
+        padding: 0.4rem 0.65rem;
+        border-radius: 9999px;
+        cursor: pointer;
+      }
+      .lang-btn.is-active {
+        background: #b40100;
+        color: #fff;
+      }
+    </style>
+  </head>
+  <body class="flex min-h-screen flex-col bg-[#fafafa] text-brand-ink font-sans antialiased">
+    <!-- Google Tag Manager (noscript) -->
+    <noscript
+      ><iframe
+        src="https://www.googletagmanager.com/ns.html?id=GTM-MX32Z36W"
+        height="0"
+        width="0"
+        style="display: none; visibility: hidden"
+      ></iframe
+    ></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    <header class="border-b border-brand-black/10 bg-white/95">
+      <div class="mx-auto flex max-w-5xl items-center justify-between px-5 py-4 sm:px-8">
+        <a href="/" class="inline-flex items-center gap-3">
+          <img
+            src="/images/kodam-kitchen-logo.webp"
+            alt="KoDam Kitchen"
+            class="h-14 w-14 rounded-md object-cover ring-1 ring-brand-black/10 sm:h-16 sm:w-16"
+          />
+          <span class="font-serif text-xl text-brand-red">KoDam Kitchen</span>
+        </a>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn is-active" data-lang="th" aria-pressed="true">ไทย</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+          <button type="button" class="lang-btn" data-lang="zh" aria-pressed="false">中文</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex flex-1 items-center px-6 py-16">
+      <div class="mx-auto max-w-xl text-center">
+        <p class="text-sm uppercase tracking-[0.28em] text-brand-gold">404</p>
+        <h1 class="mt-4 font-thai text-4xl text-brand-red sm:text-5xl" data-i18n="notfound_title">ไม่พบหน้านี้</h1>
+        <p class="mt-4 text-brand-mute" data-i18n="notfound_text">ลิงก์นี้อาจถูกย้ายหรือพิมพ์ไม่ถูกต้อง กดปุ่มด้านล่างเพื่อกลับหน้าแรก</p>
+        <a
+          href="/"
+          class="mt-8 inline-flex items-center gap-2 border border-brand-red bg-brand-red px-8 py-3.5 text-sm uppercase tracking-[0.18em] text-white transition hover:bg-white hover:text-brand-red"
+          data-i18n="notfound_home"
+        >กลับหน้าแรก</a>
+      </div>
+    </main>
+
+    <footer class="border-t border-brand-black bg-brand-black px-6 py-8 text-center text-xs tracking-wide text-white/70">
+      <p data-i18n="footer">© KoDam Kitchen · อ่าวนาง และ อ่าวน้ำเมา กระบี่</p>
+      <p class="mt-3">
+        <a href="/privacy.html" class="text-brand-gold hover:underline" data-i18n="footer_privacy">นโยบายความเป็นส่วนตัว</a>
+      </p>
+    </footer>
+
+    <script src="/i18n.js"></script>
+    <script src="/cookies.js"></script>
+    <script src="/cta.js"></script>
+  </body>
+</html>

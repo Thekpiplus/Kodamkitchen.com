@@ -8,6 +8,10 @@
       hero_tagline: "Delicious food, fresh ingredients, and a great atmosphere.",
       hero_cta: "Choose your branch",
       cta_book: "Book a table",
+      notfound_title: "Page not found",
+      notfound_text:
+        "This link may have moved or been mistyped. Use the button below to return home.",
+      notfound_home: "Back to home",
       hero_headline: "อาหารอร่อย บรรยากาศดี",
       about_hours: "We are open daily from 11am – 10.30pm",
       about_title:
@@ -137,6 +141,10 @@
       hero_tagline: "อาหารอร่อย วัตถุดิบสดใหม่ และบรรยากาศดี",
       hero_cta: "เลือกสาขาของคุณ",
       cta_book: "จองโต๊ะ",
+      notfound_title: "ไม่พบหน้านี้",
+      notfound_text:
+        "ลิงก์นี้อาจถูกย้ายหรือพิมพ์ไม่ถูกต้อง กดปุ่มด้านล่างเพื่อกลับหน้าแรก",
+      notfound_home: "กลับหน้าแรก",
       hero_headline: "อาหารอร่อย บรรยากาศดี",
       about_hours: "เปิดบริการทุกวัน 11:00 – 22:30 น.",
       about_title: "KoDam Kitchen – ร้านลับที่ต้องลอง อาหารไทยพื้นถิ่นและซีฟู้ดสดใหม่",
@@ -264,6 +272,9 @@
       hero_tagline: "美味佳肴、新鲜食材与舒适氛围",
       hero_cta: "选择分店",
       cta_book: "订位",
+      notfound_title: "找不到页面",
+      notfound_text: "该链接可能已移动或输入有误。请点击下方按钮返回首页。",
+      notfound_home: "返回首页",
       hero_headline: "美食美味 氛围舒适",
       about_hours: "每日营业 11:00 – 22:30",
       about_title: "KoDam Kitchen – 当地泰餐与海鲜的隐秘瑰宝",
