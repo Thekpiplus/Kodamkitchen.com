@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="th" data-lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Google Consent Mode: analytics stay off until the visitor accepts cookies -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag("consent", "default", {
+        ad_storage: "denied",
+        analytics_storage: "denied",
+        ad_user_data: "denied",
+        ad_personalization: "denied",
+        functionality_storage: "granted",
+        security_storage: "granted",
+        wait_for_update: 500
+      });
+    </script>
+    <title>KoDam Kitchen | นโยบายความเป็นส่วนตัว</title>
+    <meta
+      name="description"
+      content="นโยบายความเป็นส่วนตัวและการใช้คุกกี้ของ KoDam Kitchen กระบี่"
+    />
+    <link rel="icon" href="images/kodam-kitchen-logo.webp" type="image/webp" />
+    <link rel="apple-touch-icon" href="images/kodam-kitchen-logo.webp" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                red: "#b40100",
+                gold: "#ffd915",
+                black: "#111111",
+                ink: "#2a2a2a",
+                mute: "#5c5c5c",
+              },
+            },
+            fontFamily: {
+              serif: ['"Cormorant Garamond"', '"Kanit"', "Georgia", "serif"],
+              sans: ['"Outfit"', '"Kanit"', "system-ui", "sans-serif"],
+              thai: ['"Kanit"', "sans-serif"],
+            },
+            boxShadow: {
+              soft: "0 18px 50px rgba(0,0,0,0.08)",
+            },
+          },
+        },
+      };
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Kanit:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :lang(th),
+      .font-thai {
+        font-family: "Kanit", sans-serif;
+      }
+      html[data-lang="zh"] body,
+      html[lang="zh-CN"] body {
+        font-family: "Noto Sans SC", "Outfit", sans-serif;
+      }
+      .lang-switch {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.25rem;
+        padding: 0.2rem;
+        border: 1px solid rgba(17, 17, 17, 0.15);
+        border-radius: 9999px;
+        background: rgba(255, 255, 255, 0.85);
+      }
+      .lang-btn {
+        border: 0;
+        background: transparent;
+        color: rgba(17, 17, 17, 0.7);
+        font-size: 0.7rem;
+        font-weight: 600;
+        letter-spacing: 0.06em;
+        padding: 0.4rem 0.65rem;
+        border-radius: 9999px;
+        cursor: pointer;
+        transition: background 0.2s ease, color 0.2s ease;
+      }
+      .lang-btn:hover {
+        color: #111;
+        background: rgba(180, 1, 0, 0.08);
+      }
+      .lang-btn.is-active {
+        background: #b40100;
+        color: #fff;
+      }
+      html {
+        scroll-behavior: auto;
+      }
+      @media (hover: none) and (pointer: coarse) {
+        html {
+          scroll-behavior: smooth;
+          -webkit-overflow-scrolling: touch;
+        }
+      }
+    </style>
+  </head>
+  <body class="bg-[#fafafa] text-brand-ink font-sans antialiased">
+    <!-- Google Tag Manager (noscript) -->
+    <noscript
+      ><iframe
+        src="https://www.googletagmanager.com/ns.html?id=GTM-MX32Z36W"
+        height="0"
+        width="0"
+        style="display: none; visibility: hidden"
+      ></iframe
+    ></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    <header class="sticky top-0 z-20 border-b border-brand-black/10 bg-white/95 backdrop-blur">
+      <div
+        class="mx-auto flex max-w-5xl items-center justify-between px-5 py-4 sm:px-8"
+      >
+        <a href="index.html" class="group inline-flex items-center gap-3">
+          <img
+            src="images/kodam-kitchen-logo.webp"
+            alt="KoDam Kitchen"
+            class="h-14 w-14 rounded-md object-cover shadow-soft ring-1 ring-brand-black/10 sm:h-16 sm:w-16"
+          />
+          <span class="hidden text-left sm:block">
+            <span class="block font-serif text-xl text-brand-red">KoDam Kitchen</span>
+            <span class="block text-xs tracking-wide text-brand-mute" data-i18n="menu_page_back">← กลับหน้าหลัก</span>
+          </span>
+        </a>
+        <div class="flex items-center gap-3 sm:gap-5">
+          <a
+            href="index.html"
+            class="text-sm text-brand-mute transition hover:text-brand-red sm:hidden"
+            data-i18n="menu_page_back"
+          >← กลับหน้าหลัก</a>
+          <div class="lang-switch" role="group" aria-label="Language">
+            <button type="button" class="lang-btn is-active" data-lang="th" aria-pressed="true">ไทย</button>
+            <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+            <button type="button" class="lang-btn" data-lang="zh" aria-pressed="false">中文</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="px-4 py-10 sm:px-8 lg:py-14">
+      <article class="mx-auto max-w-3xl">
+        <p class="text-xs uppercase tracking-[0.28em] text-brand-gold" data-i18n="privacy_label">ความเป็นส่วนตัว</p>
+        <h1 class="mt-3 font-thai text-4xl text-brand-red sm:text-5xl" data-i18n="privacy_title">นโยบายความเป็นส่วนตัว</h1>
+        <p class="mt-3 text-sm text-brand-mute" data-i18n="privacy_updated">อัปเดตล่าสุด: 17 ธันวาคม 2026</p>
+        <div class="mx-auto mt-5 h-px w-24 bg-gradient-to-r from-transparent via-brand-black/30 to-transparent"></div>
+
+        <div class="mt-8 space-y-8 text-base font-light leading-relaxed text-brand-mute">
+          <section>
+            <h2 class="font-serif text-2xl text-brand-red" data-i18n="privacy_h_who">ผู้ควบคุมข้อมูล</h2>
+            <p class="mt-3" data-i18n="privacy_p_who">KoDam Kitchen เป็นผู้ควบคุมข้อมูลส่วนบุคคลของเว็บไซต์ kodamkitchen.com มีสาขาที่อ่าวนาง และอ่าวน้ำเมา จังหวัดกระบี่</p>
+          </section>
+          <section>
+            <h2 class="font-serif text-2xl text-brand-red" data-i18n="privacy_h_data">ข้อมูลที่เราเก็บ</h2>
+            <p class="mt-3" data-i18n="privacy_p_data">เว็บไซต์นี้ไม่บังคับให้สมัครสมาชิก หากคุณส่งอีเมลหรือทัก WhatsApp เพื่อจองโต๊ะ เราจะได้รับชื่อ เบอร์โทร หรือข้อความที่คุณส่งมาเพื่อให้บริการจองเท่านั้น นอกจากนี้เบราว์เซอร์อาจเก็บค่าตั้งค่าภาษาและการยินยอมคุกกี้ไว้ในเครื่องของคุณ</p>
+          </section>
+          <section>
+            <h2 class="font-serif text-2xl text-brand-red" data-i18n="privacy_h_cookies">คุกกี้ที่ใช้</h2>
+            <p class="mt-3" data-i18n="privacy_p_cookies">คุกกี้ที่จำเป็นใช้จำภาษาและสถานะการยินยอม คุกกี้วิเคราะห์จาก Google Tag Manager จะทำงานเมื่อคุณกดยอมรับทั้งหมดเท่านั้น คุณเปลี่ยนใจได้ทุกเมื่อจากลิงก์ตั้งค่าคุกกี้ที่ส่วนท้ายของเว็บไซต์</p>
+          </section>
+          <section>
+            <h2 class="font-serif text-2xl text-brand-red" data-i18n="privacy_h_third">บริการของบุคคลที่สาม</h2>
+            <p class="mt-3" data-i18n="privacy_p_third">หน้าเว็บอาจฝังแผนที่ Google Maps ลิงก์ WhatsApp และสคริปต์ Google Tag Manager บริการเหล่านี้มีนโยบายความเป็นส่วนตัวของตนเอง และอาจเก็บข้อมูลการใช้งานตามเงื่อนไขของแต่ละราย</p>
+          </section>
+          <section>
+            <h2 class="font-serif text-2xl text-brand-red" data-i18n="privacy_h_rights">สิทธิของคุณ</h2>
+            <p class="mt-3" data-i18n="privacy_p_rights">คุณมีสิทธิขอเข้าถึง แก้ไข ลบ หรือคัดค้านการใช้ข้อมูลส่วนบุคคล รวมถึงถอนความยินยอมคุกกี้วิเคราะห์ได้ โดยติดต่อเราตามช่องทางด้านล่าง</p>
+          </section>
+          <section>
+            <h2 class="font-serif text-2xl text-brand-red" data-i18n="privacy_h_contact">ติดต่อเรา</h2>
+            <p class="mt-3" data-i18n="privacy_p_contact">หากมีคำถามเรื่องความเป็นส่วนตัว ส่งอีเมลได้ที่ kodamkitchen19@gmail.com หรือ kodamkitchen29@gmail.com</p>
+          </section>
+        </div>
+      </article>
+    </main>
+
+    <footer class="border-t border-brand-black bg-brand-black px-6 py-8 text-center text-xs tracking-wide text-white/70">
+      <p data-i18n="footer">© KoDam Kitchen · อ่าวนาง และ อ่าวน้ำเมา กระบี่</p>
+      <p class="mt-3 flex flex-wrap items-center justify-center gap-x-4 gap-y-2">
+        <a href="privacy.html" class="text-brand-gold hover:underline" data-i18n="footer_privacy">นโยบายความเป็นส่วนตัว</a>
+        <button type="button" class="text-white/70 hover:text-brand-gold" data-cookie-settings data-i18n="cookie_settings">ตั้งค่าคุกกี้</button>
+      </p>
+    </footer>
+
+    <script src="i18n.js"></script>
+    <script src="cookies.js"></script>
+    <script src="cta.js"></script>
+    <script src="smooth-scroll.js"></script>
+  </body>
+</html>

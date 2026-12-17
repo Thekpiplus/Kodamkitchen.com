@@ -7,6 +7,7 @@
       nav_hours: "Hours",
       hero_tagline: "Delicious food, fresh ingredients, and a great atmosphere.",
       hero_cta: "Choose your branch",
+      cta_book: "Book a table",
       hero_headline: "อาหารอร่อย บรรยากาศดี",
       about_hours: "We are open daily from 11am – 10.30pm",
       about_title:
@@ -98,6 +99,35 @@
       reserve_b2_name: "Kodam Kitchen Branch 2",
       email_label: "Email",
       footer: "© KoDam Kitchen · Ao Nang & Ao Nam Mao, Krabi",
+      footer_privacy: "Privacy Policy",
+      cookie_title: "We use cookies",
+      cookie_text:
+        "This site uses necessary cookies to remember language, and analytics cookies via Google Tag Manager only if you accept.",
+      cookie_policy: "Privacy Policy",
+      cookie_necessary: "Necessary only",
+      cookie_accept: "Accept all",
+      cookie_settings: "Cookie settings",
+      privacy_label: "Privacy",
+      privacy_title: "Privacy Policy",
+      privacy_updated: "Last updated: 17 December 2026",
+      privacy_h_who: "Who we are",
+      privacy_p_who:
+        "KoDam Kitchen is the data controller for kodamkitchen.com, with branches in Ao Nang and Ao Nam Mao, Krabi.",
+      privacy_h_data: "Information we collect",
+      privacy_p_data:
+        "This website does not require an account. If you email or WhatsApp us to book a table, we receive the name, phone number, or message you send, only to handle the booking. Your browser may also store language and cookie-consent preferences on your device.",
+      privacy_h_cookies: "Cookies we use",
+      privacy_p_cookies:
+        "Necessary cookies remember language and consent. Analytics cookies from Google Tag Manager run only if you choose Accept all. You can change this anytime from Cookie settings in the footer.",
+      privacy_h_third: "Third-party services",
+      privacy_p_third:
+        "Pages may embed Google Maps, WhatsApp links, and Google Tag Manager. Those services have their own privacy policies and may collect usage data under their terms.",
+      privacy_h_rights: "Your rights",
+      privacy_p_rights:
+        "You may request access, correction, deletion, or object to processing of personal data, and you may withdraw analytics cookie consent, by contacting us below.",
+      privacy_h_contact: "Contact",
+      privacy_p_contact:
+        "For privacy questions, email kodamkitchen19@gmail.com or kodamkitchen29@gmail.com.",
     },
     th: {
       nav_menu: "เมนู",
@@ -106,6 +136,7 @@
       nav_hours: "เวลาเปิด",
       hero_tagline: "อาหารอร่อย วัตถุดิบสดใหม่ และบรรยากาศดี",
       hero_cta: "เลือกสาขาของคุณ",
+      cta_book: "จองโต๊ะ",
       hero_headline: "อาหารอร่อย บรรยากาศดี",
       about_hours: "เปิดบริการทุกวัน 11:00 – 22:30 น.",
       about_title: "KoDam Kitchen – ร้านลับที่ต้องลอง อาหารไทยพื้นถิ่นและซีฟู้ดสดใหม่",
@@ -195,6 +226,35 @@
       reserve_b2_name: "Kodam Kitchen สาขา 2",
       email_label: "อีเมล",
       footer: "© KoDam Kitchen · อ่าวนาง และ อ่าวน้ำเมา กระบี่",
+      footer_privacy: "นโยบายความเป็นส่วนตัว",
+      cookie_title: "เราใช้คุกกี้",
+      cookie_text:
+        "เว็บไซต์ใช้คุกกี้ที่จำเป็นเพื่อจดจำภาษา และใช้คุกกี้วิเคราะห์ผ่าน Google Tag Manager เมื่อคุณยินยอม",
+      cookie_policy: "นโยบายความเป็นส่วนตัว",
+      cookie_necessary: "เฉพาะที่จำเป็น",
+      cookie_accept: "ยอมรับทั้งหมด",
+      cookie_settings: "ตั้งค่าคุกกี้",
+      privacy_label: "ความเป็นส่วนตัว",
+      privacy_title: "นโยบายความเป็นส่วนตัว",
+      privacy_updated: "อัปเดตล่าสุด: 17 ธันวาคม 2026",
+      privacy_h_who: "ผู้ควบคุมข้อมูล",
+      privacy_p_who:
+        "KoDam Kitchen เป็นผู้ควบคุมข้อมูลส่วนบุคคลของเว็บไซต์ kodamkitchen.com มีสาขาที่อ่าวนาง และอ่าวน้ำเมา จังหวัดกระบี่",
+      privacy_h_data: "ข้อมูลที่เราเก็บ",
+      privacy_p_data:
+        "เว็บไซต์นี้ไม่บังคับให้สมัครสมาชิก หากคุณส่งอีเมลหรือทัก WhatsApp เพื่อจองโต๊ะ เราจะได้รับชื่อ เบอร์โทร หรือข้อความที่คุณส่งมาเพื่อให้บริการจองเท่านั้น นอกจากนี้เบราว์เซอร์อาจเก็บค่าตั้งค่าภาษาและการยินยอมคุกกี้ไว้ในเครื่องของคุณ",
+      privacy_h_cookies: "คุกกี้ที่ใช้",
+      privacy_p_cookies:
+        "คุกกี้ที่จำเป็นใช้จำภาษาและสถานะการยินยอม คุกกี้วิเคราะห์จาก Google Tag Manager จะทำงานเมื่อคุณกดยอมรับทั้งหมดเท่านั้น คุณเปลี่ยนใจได้ทุกเมื่อจากลิงก์ตั้งค่าคุกกี้ที่ส่วนท้ายของเว็บไซต์",
+      privacy_h_third: "บริการของบุคคลที่สาม",
+      privacy_p_third:
+        "หน้าเว็บอาจฝังแผนที่ Google Maps ลิงก์ WhatsApp และสคริปต์ Google Tag Manager บริการเหล่านี้มีนโยบายความเป็นส่วนตัวของตนเอง และอาจเก็บข้อมูลการใช้งานตามเงื่อนไขของแต่ละราย",
+      privacy_h_rights: "สิทธิของคุณ",
+      privacy_p_rights:
+        "คุณมีสิทธิขอเข้าถึง แก้ไข ลบ หรือคัดค้านการใช้ข้อมูลส่วนบุคคล รวมถึงถอนความยินยอมคุกกี้วิเคราะห์ได้ โดยติดต่อเราตามช่องทางด้านล่าง",
+      privacy_h_contact: "ติดต่อเรา",
+      privacy_p_contact:
+        "หากมีคำถามเรื่องความเป็นส่วนตัว ส่งอีเมลได้ที่ kodamkitchen19@gmail.com หรือ kodamkitchen29@gmail.com",
     },
     zh: {
       nav_menu: "菜单",
@@ -203,6 +263,7 @@
       nav_hours: "营业时间",
       hero_tagline: "美味佳肴、新鲜食材与舒适氛围",
       hero_cta: "选择分店",
+      cta_book: "订位",
       hero_headline: "美食美味 氛围舒适",
       about_hours: "每日营业 11:00 – 22:30",
       about_title: "KoDam Kitchen – 当地泰餐与海鲜的隐秘瑰宝",
@@ -285,6 +346,35 @@
       reserve_b2_name: "Kodam Kitchen 分店 2",
       email_label: "邮箱",
       footer: "© KoDam Kitchen · 奥南 & Ao Nam Mao，甲米",
+      footer_privacy: "隐私政策",
+      cookie_title: "我们使用 Cookie",
+      cookie_text:
+        "本网站使用必要 Cookie 记住语言；仅在您同意后，才会通过 Google Tag Manager 启用分析 Cookie。",
+      cookie_policy: "隐私政策",
+      cookie_necessary: "仅必要",
+      cookie_accept: "全部接受",
+      cookie_settings: "Cookie 设置",
+      privacy_label: "隐私",
+      privacy_title: "隐私政策",
+      privacy_updated: "最近更新：2026年12月17日",
+      privacy_h_who: "我们是谁",
+      privacy_p_who:
+        "KoDam Kitchen 是 kodamkitchen.com 的个人数据控制者，分店位于甲米的奥南与 Ao Nam Mao。",
+      privacy_h_data: "我们收集的信息",
+      privacy_p_data:
+        "本网站无需注册。若您通过电子邮件或 WhatsApp 订位，我们仅会收到您发送的姓名、电话或留言，用于处理订位。浏览器也可能在您的设备上保存语言与 Cookie 同意偏好。",
+      privacy_h_cookies: "我们使用的 Cookie",
+      privacy_p_cookies:
+        "必要 Cookie 用于记住语言与同意状态。来自 Google Tag Manager 的分析 Cookie 仅在您选择“全部接受”后运行。您可随时通过页脚的 Cookie 设置更改。",
+      privacy_h_third: "第三方服务",
+      privacy_p_third:
+        "页面可能嵌入 Google 地图、WhatsApp 链接与 Google Tag Manager。这些服务有各自的隐私政策，并可能按其条款收集使用数据。",
+      privacy_h_rights: "您的权利",
+      privacy_p_rights:
+        "您可通过下方联系方式，要求访问、更正、删除或反对处理个人数据，也可撤回分析 Cookie 同意。",
+      privacy_h_contact: "联系我们",
+      privacy_p_contact:
+        "如有隐私相关问题，请发送邮件至 kodamkitchen19@gmail.com 或 kodamkitchen29@gmail.com。",
     },
   };
 
